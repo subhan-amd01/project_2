@@ -1,0 +1,154 @@
+Device: cpu
+Rows: 48160
+Train 38528 | Val 4816 | Test 4816
+Embeddings ban rahi hain (sirf ek baar, CPU par kafi waqt lag sakta hai)...
+Done in 20.1 min: (48160, 384)
+Noisy train rows hata di: 3855 (train ab 34673). Val/Test waisa hi.
+
+Class weights (train rows se):
+  crime          rows= 3151  weight=1.100
+  energy         rows= 3741  weight=0.927
+  entertainment  rows= 4159  weight=0.834
+  environment    rows= 3814  weight=0.909
+  health         rows= 3214  weight=1.079
+  politics       rows= 3960  weight=0.876
+  science        rows= 3250  weight=1.067
+  sports         rows= 1952  weight=1.776
+  stocks         rows= 3472  weight=0.999
+  technology     rows= 3960  weight=0.876
+
+===== Model 1/3 =====
+[seed 42] epoch   1 | train loss 0.3223 acc 0.9479 | val loss 0.3821 acc 0.9196 F1 0.9203 | ratio 1.19
+[seed 42] epoch   2 | train loss 0.2740 acc 0.9580 | val loss 0.3365 acc 0.9302 F1 0.9308 | ratio 1.23
+[seed 42] epoch   3 | train loss 0.2902 acc 0.9621 | val loss 0.3569 acc 0.9265 F1 0.9273 | ratio 1.23
+[seed 42] epoch   4 | train loss 0.2896 acc 0.9655 | val loss 0.3575 acc 0.9329 F1 0.9335 | ratio 1.23
+[seed 42] epoch   5 | train loss 0.2594 acc 0.9668 | val loss 0.3304 acc 0.9311 F1 0.9320 | ratio 1.27
+[seed 42] epoch   6 | train loss 0.2355 acc 0.9721 | val loss 0.3061 acc 0.9369 F1 0.9376 | ratio 1.30
+[seed 42] epoch   7 | train loss 0.2678 acc 0.9706 | val loss 0.3389 acc 0.9323 F1 0.9331 | ratio 1.27
+[seed 42] epoch   8 | train loss 0.2654 acc 0.9753 | val loss 0.3377 acc 0.9363 F1 0.9369 | ratio 1.27
+[seed 42] epoch   9 | train loss 0.2608 acc 0.9751 | val loss 0.3350 acc 0.9396 F1 0.9401 | ratio 1.28
+[seed 42] epoch  10 | train loss 0.2041 acc 0.9766 | val loss 0.2806 acc 0.9400 F1 0.9407 | ratio 1.37
+[seed 42] epoch  11 | train loss 0.2383 acc 0.9766 | val loss 0.3163 acc 0.9367 F1 0.9375 | ratio 1.33
+[seed 42] epoch  12 | train loss 0.2327 acc 0.9771 | val loss 0.3132 acc 0.9344 F1 0.9352 | ratio 1.35
+[seed 42] epoch  13 | train loss 0.2214 acc 0.9767 | val loss 0.3003 acc 0.9383 F1 0.9394 | ratio 1.36
+[seed 42] epoch  14 | train loss 0.2227 acc 0.9792 | val loss 0.3048 acc 0.9383 F1 0.9392 | ratio 1.37
+[seed 42] epoch  15 | train loss 0.2312 acc 0.9815 | val loss 0.3116 acc 0.9414 F1 0.9419 | ratio 1.35
+[seed 42] epoch  16 | train loss 0.2527 acc 0.9827 | val loss 0.3351 acc 0.9404 F1 0.9411 | ratio 1.33
+[seed 42] epoch  17 | train loss 0.2236 acc 0.9819 | val loss 0.3094 acc 0.9396 F1 0.9401 | ratio 1.38
+[seed 42] epoch  18 | train loss 0.2206 acc 0.9828 | val loss 0.3057 acc 0.9406 F1 0.9412 | ratio 1.39
+[seed 42] epoch  19 | train loss 0.2111 acc 0.9836 | val loss 0.2984 acc 0.9381 F1 0.9388 | ratio 1.41
+[seed 42] epoch  20 | train loss 0.2342 acc 0.9837 | val loss 0.3209 acc 0.9381 F1 0.9389 | ratio 1.37
+[seed 42] epoch  21 | train loss 0.2186 acc 0.9858 | val loss 0.3051 acc 0.9406 F1 0.9415 | ratio 1.40
+[seed 42] epoch  22 | train loss 0.2141 acc 0.9856 | val loss 0.3026 acc 0.9412 F1 0.9421 | ratio 1.41
+[seed 42] epoch  23 | train loss 0.2107 acc 0.9862 | val loss 0.3009 acc 0.9404 F1 0.9412 | ratio 1.43
+[seed 42] epoch  24 | train loss 0.2104 acc 0.9865 | val loss 0.3010 acc 0.9404 F1 0.9409 | ratio 1.43
+[seed 42] epoch  25 | train loss 0.2132 acc 0.9866 | val loss 0.3037 acc 0.9406 F1 0.9413 | ratio 1.42
+[seed 42] epoch  26 | train loss 0.2042 acc 0.9866 | val loss 0.2965 acc 0.9390 F1 0.9394 | ratio 1.45
+[seed 42] epoch  27 | train loss 0.2168 acc 0.9867 | val loss 0.3091 acc 0.9400 F1 0.9405 | ratio 1.43
+[seed 42] epoch  28 | train loss 0.2031 acc 0.9869 | val loss 0.2962 acc 0.9404 F1 0.9410 | ratio 1.46
+[seed 42] epoch  29 | train loss 0.2019 acc 0.9873 | val loss 0.2946 acc 0.9412 F1 0.9416 | ratio 1.46
+[seed 42] epoch  30 | train loss 0.2030 acc 0.9877 | val loss 0.2964 acc 0.9414 F1 0.9419 | ratio 1.46
+[seed 42] epoch  31 | train loss 0.2084 acc 0.9879 | val loss 0.3018 acc 0.9404 F1 0.9409 | ratio 1.45
+[seed 42] epoch  32 | train loss 0.2108 acc 0.9881 | val loss 0.3041 acc 0.9414 F1 0.9421 | ratio 1.44
+[seed 42] early stopping, best val F1 0.9421
+
+===== Model 2/3 =====
+[seed 43] epoch   1 | train loss 0.2968 acc 0.9452 | val loss 0.3546 acc 0.9221 F1 0.9226 | ratio 1.19
+[seed 43] epoch   2 | train loss 0.3262 acc 0.9518 | val loss 0.3894 acc 0.9234 F1 0.9240 | ratio 1.19
+[seed 43] epoch   3 | train loss 0.2636 acc 0.9615 | val loss 0.3273 acc 0.9311 F1 0.9317 | ratio 1.24
+[seed 43] epoch   4 | train loss 0.2965 acc 0.9623 | val loss 0.3609 acc 0.9323 F1 0.9332 | ratio 1.22
+[seed 43] epoch   5 | train loss 0.2568 acc 0.9689 | val loss 0.3232 acc 0.9365 F1 0.9370 | ratio 1.26
+[seed 43] epoch   6 | train loss 0.2370 acc 0.9689 | val loss 0.3076 acc 0.9336 F1 0.9341 | ratio 1.30
+[seed 43] epoch   7 | train loss 0.2536 acc 0.9693 | val loss 0.3274 acc 0.9323 F1 0.9331 | ratio 1.29
+[seed 43] epoch   8 | train loss 0.2678 acc 0.9687 | val loss 0.3397 acc 0.9319 F1 0.9326 | ratio 1.27
+[seed 43] epoch   9 | train loss 0.2583 acc 0.9719 | val loss 0.3320 acc 0.9350 F1 0.9359 | ratio 1.29
+[seed 43] epoch  10 | train loss 0.2487 acc 0.9765 | val loss 0.3241 acc 0.9371 F1 0.9375 | ratio 1.30
+[seed 43] epoch  11 | train loss 0.2464 acc 0.9755 | val loss 0.3218 acc 0.9367 F1 0.9373 | ratio 1.31
+[seed 43] epoch  12 | train loss 0.2463 acc 0.9766 | val loss 0.3218 acc 0.9400 F1 0.9404 | ratio 1.31
+[seed 43] epoch  13 | train loss 0.2318 acc 0.9776 | val loss 0.3086 acc 0.9417 F1 0.9419 | ratio 1.33
+[seed 43] epoch  14 | train loss 0.2340 acc 0.9796 | val loss 0.3117 acc 0.9404 F1 0.9406 | ratio 1.33
+[seed 43] epoch  15 | train loss 0.2400 acc 0.9792 | val loss 0.3180 acc 0.9410 F1 0.9415 | ratio 1.33
+[seed 43] epoch  16 | train loss 0.2307 acc 0.9811 | val loss 0.3094 acc 0.9408 F1 0.9413 | ratio 1.34
+[seed 43] epoch  17 | train loss 0.2184 acc 0.9808 | val loss 0.2991 acc 0.9392 F1 0.9399 | ratio 1.37
+[seed 43] epoch  18 | train loss 0.2154 acc 0.9823 | val loss 0.2960 acc 0.9423 F1 0.9426 | ratio 1.37
+[seed 43] epoch  19 | train loss 0.2282 acc 0.9838 | val loss 0.3089 acc 0.9417 F1 0.9424 | ratio 1.35
+[seed 43] epoch  20 | train loss 0.2291 acc 0.9834 | val loss 0.3106 acc 0.9425 F1 0.9430 | ratio 1.36
+[seed 43] epoch  21 | train loss 0.2311 acc 0.9829 | val loss 0.3148 acc 0.9412 F1 0.9416 | ratio 1.36
+[seed 43] epoch  22 | train loss 0.2170 acc 0.9839 | val loss 0.3014 acc 0.9408 F1 0.9417 | ratio 1.39
+[seed 43] epoch  23 | train loss 0.2172 acc 0.9838 | val loss 0.3027 acc 0.9402 F1 0.9408 | ratio 1.39
+[seed 43] epoch  24 | train loss 0.2209 acc 0.9829 | val loss 0.3063 acc 0.9377 F1 0.9384 | ratio 1.39
+[seed 43] epoch  25 | train loss 0.2255 acc 0.9845 | val loss 0.3113 acc 0.9385 F1 0.9393 | ratio 1.38
+[seed 43] epoch  26 | train loss 0.2244 acc 0.9856 | val loss 0.3100 acc 0.9410 F1 0.9417 | ratio 1.38
+[seed 43] epoch  27 | train loss 0.2336 acc 0.9851 | val loss 0.3190 acc 0.9406 F1 0.9413 | ratio 1.37
+[seed 43] epoch  28 | train loss 0.2317 acc 0.9846 | val loss 0.3179 acc 0.9404 F1 0.9410 | ratio 1.37
+[seed 43] epoch  29 | train loss 0.2221 acc 0.9847 | val loss 0.3086 acc 0.9419 F1 0.9425 | ratio 1.39
+[seed 43] epoch  30 | train loss 0.2118 acc 0.9852 | val loss 0.2988 acc 0.9423 F1 0.9428 | ratio 1.41
+[seed 43] early stopping, best val F1 0.9430
+
+===== Model 3/3 =====
+[seed 44] epoch   1 | train loss 0.2958 acc 0.9479 | val loss 0.3598 acc 0.9176 F1 0.9190 | ratio 1.22
+[seed 44] epoch   2 | train loss 0.2862 acc 0.9554 | val loss 0.3503 acc 0.9242 F1 0.9255 | ratio 1.22
+[seed 44] epoch   3 | train loss 0.2786 acc 0.9583 | val loss 0.3455 acc 0.9286 F1 0.9296 | ratio 1.24
+[seed 44] epoch   4 | train loss 0.2523 acc 0.9653 | val loss 0.3177 acc 0.9392 F1 0.9402 | ratio 1.26
+[seed 44] epoch   5 | train loss 0.2666 acc 0.9692 | val loss 0.3361 acc 0.9363 F1 0.9370 | ratio 1.26
+[seed 44] epoch   6 | train loss 0.2674 acc 0.9702 | val loss 0.3394 acc 0.9323 F1 0.9333 | ratio 1.27
+[seed 44] epoch   7 | train loss 0.2433 acc 0.9712 | val loss 0.3183 acc 0.9323 F1 0.9332 | ratio 1.31
+[seed 44] epoch   8 | train loss 0.2595 acc 0.9737 | val loss 0.3362 acc 0.9365 F1 0.9376 | ratio 1.30
+[seed 44] epoch   9 | train loss 0.2528 acc 0.9752 | val loss 0.3279 acc 0.9379 F1 0.9386 | ratio 1.30
+[seed 44] epoch  10 | train loss 0.2488 acc 0.9768 | val loss 0.3250 acc 0.9408 F1 0.9415 | ratio 1.31
+[seed 44] epoch  11 | train loss 0.2576 acc 0.9766 | val loss 0.3332 acc 0.9412 F1 0.9422 | ratio 1.29
+[seed 44] epoch  12 | train loss 0.2445 acc 0.9751 | val loss 0.3225 acc 0.9358 F1 0.9368 | ratio 1.32
+[seed 44] epoch  13 | train loss 0.2231 acc 0.9795 | val loss 0.3006 acc 0.9425 F1 0.9433 | ratio 1.35
+[seed 44] epoch  14 | train loss 0.2246 acc 0.9801 | val loss 0.3010 acc 0.9439 F1 0.9448 | ratio 1.34
+[seed 44] epoch  15 | train loss 0.2090 acc 0.9820 | val loss 0.2894 acc 0.9431 F1 0.9441 | ratio 1.38
+[seed 44] epoch  16 | train loss 0.2325 acc 0.9819 | val loss 0.3134 acc 0.9425 F1 0.9435 | ratio 1.35
+[seed 44] epoch  17 | train loss 0.2266 acc 0.9784 | val loss 0.3093 acc 0.9379 F1 0.9390 | ratio 1.36
+[seed 44] epoch  18 | train loss 0.2269 acc 0.9814 | val loss 0.3103 acc 0.9412 F1 0.9421 | ratio 1.37
+[seed 44] epoch  19 | train loss 0.2147 acc 0.9836 | val loss 0.2987 acc 0.9431 F1 0.9440 | ratio 1.39
+[seed 44] epoch  20 | train loss 0.2241 acc 0.9844 | val loss 0.3085 acc 0.9433 F1 0.9441 | ratio 1.38
+[seed 44] epoch  21 | train loss 0.2248 acc 0.9835 | val loss 0.3098 acc 0.9417 F1 0.9425 | ratio 1.38
+[seed 44] epoch  22 | train loss 0.2358 acc 0.9852 | val loss 0.3219 acc 0.9429 F1 0.9436 | ratio 1.37
+[seed 44] epoch  23 | train loss 0.2193 acc 0.9853 | val loss 0.3054 acc 0.9423 F1 0.9430 | ratio 1.39
+[seed 44] epoch  24 | train loss 0.2189 acc 0.9850 | val loss 0.3050 acc 0.9437 F1 0.9445 | ratio 1.39
+[seed 44] early stopping, best val F1 0.9448
+
+================ FINAL RESULT (ensemble) ================
+Train accuracy 0.9839 | macro F1 0.9842 | loss 0.2218
+Val   accuracy 0.9437 | macro F1 0.9443 | loss 0.3027
+Test  accuracy 0.9439 | macro F1 0.9447 | loss 0.3028
+Train-Test accuracy gap: 0.0400
+Loss ratio (test/train): 1.37
+Natija: Theek hai: thora overfitting, lekin qabil-e-qubool.
+
+Category wise result (test set):
+
+               precision    recall  f1-score   support
+
+        crime     0.9354    0.9589    0.9470       438
+       energy     0.9531    0.9385    0.9457       520
+entertainment     0.9441    0.9359    0.9399       577
+  environment     0.9126    0.9264    0.9195       530
+       health     0.9326    0.9597    0.9460       447
+     politics     0.9798    0.8818    0.9282       550
+      science     0.9376    0.9667    0.9520       451
+       sports     0.9178    0.9889    0.9520       271
+       stocks     0.9514    0.9751    0.9631       482
+   technology     0.9629    0.9436    0.9532       550
+
+     accuracy                         0.9439      4816
+    macro avg     0.9427    0.9476    0.9447      4816
+ weighted avg     0.9446    0.9439    0.9438      4816
+
+               crime  energy  entertainment  environment  health  politics  science  sports  stocks  technology
+crime            420       0              3            9       2         1        2       0       1           0
+energy             0     488              1            7       9         1        0       3       8           3
+entertainment      4       3            540            7       2         2        5      10       2           2
+environment        6       3              4          491       7         1       12       3       2           1
+health             2       1              2            3     429         0        5       1       0           4
+politics          16      10              8           11       5       485        1       4       4           6
+science            0       1              5            3       3         0      436       0       1           2
+sports             0       0              2            0       0         1        0     268       0           0
+stocks             0       3              0            3       0         3        0       1     470           2
+technology         1       3              7            4       3         1        4       2       6         519
+
+Saved in: D:\Limeox project 1\model_output
